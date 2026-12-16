@@ -5,11 +5,17 @@ build-backend = "hatchling.build"
 [project]
 name = "file_sentinel"
 version = "0.1.0"
-description = "A Python project."
+description = "A local-first folder watcher and verified append-only backup CLI."
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.12"
 authors = [{ name = "Sherif-Dev" }]
-dependencies = []
+dependencies = [
+    "watchdog>=7.1.1",
+]
+
+[project.urls]
+Repository = "https://github.com/daedlues/file_sentinel"
 
 [project.scripts]
 "file_sentinel" = "file_sentinel.main:main"

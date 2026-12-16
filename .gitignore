@@ -31,3 +31,12 @@ htmlcov/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Editor swap / backup files
+*.swp
+*.swo
+*~
+
+# Local file_sentinel runtime / demo artifacts
+.file_sentinel/
+*.log
